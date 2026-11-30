@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useMemo,useState} from "react";
 import {Search,UserRound,ArrowRight,Truck,ShieldCheck,PackageCheck,Menu,X,ChevronRight} from "lucide-react";
-type Product={id:string;name:string;description?:string;brand?:string;indicative_price?:number|null;category_id?:string;image_path?:string|null;is_featured?:boolean};
+type Product={id:string;name:string;description?:string;brand?:string;indicative_price?:number|null;delivery_class?:"portable"|"bulky";category_id?:string;image_path?:string|null;is_featured?:boolean};
 type Category={id:string;name:string;description?:string};
 const BASE="https://nsehqfhumeowwzypbozm.supabase.co";
 const productImage=(path?:string|null)=>!path?null:path.startsWith("http")?path:BASE+"/storage/v1/object/public/product-images/"+path;
